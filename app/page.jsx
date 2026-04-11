@@ -1,10 +1,7 @@
 export default function Home (){
   return(
     <div>
-      Hello World!
-
-    <h2>Wow</h2>
-      <h1>Hello my name is kingsley</h1>
+      <h1 className="bg-orange-600 text-white p-10 text-center text-7xl font-black">Welcome to TEST brach</h1>
       <a href="http://localhost3000/about"></a>
     </div>
   )
